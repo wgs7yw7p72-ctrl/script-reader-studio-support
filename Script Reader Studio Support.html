@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Script Reader Studio — Support</title>
-  <meta name="description" content="Official support, FAQ, and privacy information for Script Reader Studio." />
+  <title>Script Reader Studio — Privacy & Support</title>
+  <meta name="description" content="Privacy policy, support, and accessibility information for Script Reader Studio on iPhone and iPad." />
   <style>
     :root {
       --bg: #0f1115;
@@ -46,7 +46,7 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background-color: var(--bg);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.65;
       -webkit-font-smoothing: antialiased;
     }
 
@@ -114,24 +114,33 @@
       font-size: clamp(1.9rem, 4vw, 2.5rem);
       line-height: 1.15;
       letter-spacing: -0.025em;
-      margin-bottom: 0.75rem;
+      margin-bottom: 0.5rem;
     }
 
-    .hero p {
+    .meta {
       color: var(--muted);
-      font-size: 1.05rem;
-      max-width: 60ch;
+      font-size: 0.95rem;
+      font-weight: 500;
     }
 
     section {
-      margin-bottom: 2.75rem;
+      margin-bottom: 3rem;
       scroll-margin-top: 5rem;
     }
 
     h2 {
-      font-size: 1.35rem;
+      font-size: 1.45rem;
       letter-spacing: -0.015em;
       margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h3 {
+      font-size: 1.1rem;
+      margin-top: 1.5rem;
+      margin-bottom: 0.5rem;
+      color: var(--text);
     }
 
     .card {
@@ -141,21 +150,18 @@
       padding: 1.5rem;
     }
 
-    .contact-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 1rem;
+    .card > h3:first-child {
+      margin-top: 0;
     }
 
-    .contact-card h3 {
-      font-size: 1rem;
-      margin-bottom: 0.35rem;
-    }
-
-    .contact-card p {
+    p {
       color: var(--muted);
-      font-size: 0.92rem;
-      margin-bottom: 1rem;
+      font-size: 0.97rem;
+      margin-bottom: 0.95rem;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
     }
 
     .btn {
@@ -164,8 +170,9 @@
       color: #ffffff;
       font-weight: 600;
       font-size: 0.9rem;
-      padding: 0.6rem 1.1rem;
+      padding: 0.65rem 1.15rem;
       border-radius: 8px;
+      margin-top: 0.5rem;
       transition: background-color 0.15s ease;
     }
 
@@ -178,6 +185,7 @@
       display: flex;
       flex-direction: column;
       gap: 0.75rem;
+      margin-top: 1.5rem;
     }
 
     details {
@@ -195,6 +203,7 @@
       justify-content: space-between;
       align-items: center;
       gap: 1rem;
+      color: var(--text);
     }
 
     summary::-webkit-details-marker {
@@ -218,16 +227,6 @@
       font-size: 0.95rem;
     }
 
-    .policy-text p {
-      color: var(--muted);
-      font-size: 0.95rem;
-      margin-bottom: 0.85rem;
-    }
-
-    .policy-text p:last-child {
-      margin-bottom: 0;
-    }
-
     footer {
       border-top: 1px solid var(--border);
       text-align: center;
@@ -242,65 +241,69 @@
     <div class="nav-inner">
       <a href="#top" class="brand">Script Reader Studio</a>
       <nav>
-        <a href="#support">Support</a>
-        <a href="#faq">FAQ</a>
         <a href="#privacy">Privacy</a>
+        <a href="#support">Support</a>
       </nav>
     </div>
   </header>
 
   <main id="top">
     <div class="hero">
-      <h1>Script Reader Studio Support</h1>
-      <p>Get help with importing scripts, playback, formatting, or troubleshooting. Reach out anytime if you run into an issue or have a feature request.</p>
+      <h1>Script Reader Studio</h1>
+      <p class="meta">iPhone and iPad · Version 1.0.2 · December 30, 2026</p>
     </div>
 
-    <section id="support">
-      <h2>Contact Support</h2>
-      <div class="contact-grid">
-        <div class="card contact-card">
-          <h3>Email Support</h3>
-          <p>For bug reports, account questions, or general assistance, send us an email with your device model and app version.</p>
-          <a class="btn" href="mailto:support@yourdomain.com?subject=Script%20Reader%20Studio%20Support">Email Support</a>
-        </div>
-        <div class="card contact-card">
-          <h3>Feature Requests</h3>
-          <p>Have an idea that would make reading or rehearsing scripts easier? We read every suggestion.</p>
-          <a class="btn" href="mailto:support@yourdomain.com?subject=Script%20Reader%20Studio%20Feature%20Request">Send Feedback</a>
-        </div>
+    <section id="privacy">
+      <h2>Privacy policy</h2>
+      <div class="card">
+        <p>Your scripts and audio are processed on your device. Script Reader Studio does not send them to the developer. You can use the app offline without an account. It has no advertising, analytics or tracking tools.</p>
+
+        <h3>What the app uses</h3>
+
+        <h3>Scripts and voices</h3>
+        <p>The app uses the text you enter or paste to generate speech. If you enable Personal Voice, Apple’s speech system reads the text aloud. The app never receives a copy of your voice model.</p>
+
+        <h3>Microphone and audio output</h3>
+        <p>The Record Voice feature uses your microphone to capture audio for playback and voice effects. Your device manages connected audio devices. You can change microphone access under Settings → Privacy &amp; Security → Microphone and manage Personal Voice under Settings → Accessibility → Personal Voice.</p>
+
+        <h3>Preferences and temporary files</h3>
+        <p>The app saves your appearance preference and pronunciation rules on your device until you change them or remove the app and its data. Tap a rule in Settings to edit or delete it. Recording another take replaces the current one. Temporary audio and data summaries may be cleared by the operating system.</p>
+        <p>In the Privacy tab, choose Delete Temporary Files to remove recordings, generated speech, processed audio and the data summary. This leaves the current script and pronunciation rules in place. The data summary contains settings and audio filenames. It excludes script text and audio content.</p>
+
+        <h3>Sharing, backups and support</h3>
+        <p>We do not sell your information or share it with advertisers. Copying text, sharing files and backing up your device can create separate copies. Your chosen services handle them under their own privacy policies. Delete those copies separately.</p>
+        <p>If you email us, we receive your email address and the information you include. We use it to respond to your request. You can ask us to delete your correspondence using the address below. Please leave out sensitive scripts, recordings and patient information.</p>
+        <p>The app is intended for general use. We do not knowingly collect anyone's (including children) information through the app.<p>
+        <p>Changes to any conditions listed in this policy will appear here with an updated date.</p>
       </div>
     </section>
 
-    <section id="faq">
-      <h2>Frequently Asked Questions</h2>
+    <section id="support">
+      <h2>Support and accessibility</h2>
+      <div class="card">
+        <p>For help with the app, privacy questions or accessibility feedback, email the developer at <a href="mailto:alexsmarthelp@gmail.com">alexsmarthelp@gmail.com</a>. Include the app version, device model and steps that led to the problem.</p>
+        <a class="btn" href="mailto:alexsmarthelp@gmail.com?subject=Script%20Reader%20Studio%20Support">Email Support</a>
+      </div>
+
       <div class="faq-list">
         <details>
-          <summary>How do I report a bug or crash?</summary>
-          <p>Email support with a brief description of what happened, the steps to reproduce it, and your device/OS version. Screenshots or screen recordings are always helpful.</p>
+          <summary>How do I change a pronunciation?</summary>
+          <p>In Settings, turn on Apply Pronunciation Rules and tap Add Pronunciation Rule. Enter the written term and how it should sound, then tap Save.</p>
         </details>
         <details>
-          <summary>What should I check if a script won’t import or format properly?</summary>
-          <p>Make sure the file is saved locally on your device and uses a supported text or document format. If the issue persists, try closing and reopening the app or re-importing the file.</p>
+          <summary>Why can’t I hear playback?</summary>
+          <p>Check the volume and active output in Settings → Bluetooth &amp; Audio Output. Choose the speaker or headphones you want to use.</p>
         </details>
         <details>
-          <summary>How do I request a refund or manage a subscription?</summary>
-          <p>Not applicable since the app is free with no subscriptions needed. </p>
+          <summary>How can I make text easier to read?</summary>
+          <p>Open your device’s Settings → Accessibility → Display &amp; Text Size. Try Larger Text or Increase Contrast. In Script Reader, use the full-screen button to give your script more space.</p>
         </details>
-      </div>
-    </section>
-
-    <section id="privacy">
-      <h2>Privacy Policy</h2>
-      <div class="card policy-text">
-        <p><strong>Data Collection:</strong> Script Reader Studio is designed to respect your privacy. We do not sell, rent, or trade your personal information or script content to third parties.</p>
-        <p><strong>Support Emails:</strong> When you contact support by email, your email address and message are used solely to respond to your inquiry and resolve your issue.</p>
-        <p><strong>Updates:</strong> Any updates to this privacy notice will be posted directly on this page. Last updated: December 2026.</p>
       </div>
     </section>
   </main>
 
   <footer>
-    &copy; 2026 Script Reader Studio. All rights reserved.
+    Script Reader Studio · Alex Lopez · Austin, Texas
   </footer>
 </body>
 </html>
