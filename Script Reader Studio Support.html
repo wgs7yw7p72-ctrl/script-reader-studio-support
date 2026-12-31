@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Script Reader Studio — Support</title>
+  <meta name="description" content="Official support, FAQ, and privacy information for Script Reader Studio." />
+  <style>
+    :root {
+      --bg: #0f1115;
+      --surface: #171a21;
+      --surface-hover: #1e222b;
+      --border: #262b36;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --radius: 12px;
+      --max-w: 760px;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --surface: #ffffff;
+        --surface-hover: #f1f5f9;
+        --border: #e2e8f0;
+        --text: #0f172a;
+        --muted: #64748b;
+        --accent: #2563eb;
+        --accent-hover: #1d4ed8;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      background-color: var(--surface);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .nav-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 1rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+
+    nav {
+      display: flex;
+      gap: 1.25rem;
+      font-size: 0.9rem;
+    }
+
+    nav a {
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    main {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 3rem 1.25rem 4rem;
+    }
+
+    .hero {
+      margin-bottom: 2.5rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.9rem, 4vw, 2.5rem);
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 60ch;
+    }
+
+    section {
+      margin-bottom: 2.75rem;
+      scroll-margin-top: 5rem;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      letter-spacing: -0.015em;
+      margin-bottom: 1rem;
+    }
+
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+    }
+
+    .contact-card h3 {
+      font-size: 1rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .contact-card p {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 1rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--accent);
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 0.6rem 1.1rem;
+      border-radius: 8px;
+      transition: background-color 0.15s ease;
+    }
+
+    .btn:hover {
+      background-color: var(--accent-hover);
+      text-decoration: none;
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    details {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem 1.25rem;
+    }
+
+    summary {
+      font-weight: 600;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      content: "+";
+      font-size: 1.2rem;
+      color: var(--muted);
+      line-height: 1;
+    }
+
+    details[open] summary::after {
+      content: "−";
+    }
+
+    details p {
+      margin-top: 0.75rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .policy-text p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .policy-text p:last-child {
+      margin-bottom: 0;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      text-align: center;
+      padding: 2rem 1.25rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-inner">
+      <a href="#top" class="brand">Script Reader Studio</a>
+      <nav>
+        <a href="#support">Support</a>
+        <a href="#faq">FAQ</a>
+        <a href="#privacy">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <h1>Script Reader Studio Support</h1>
+      <p>Get help with importing scripts, playback, formatting, or troubleshooting. Reach out anytime if you run into an issue or have a feature request.</p>
+    </div>
+
+    <section id="support">
+      <h2>Contact Support</h2>
+      <div class="contact-grid">
+        <div class="card contact-card">
+          <h3>Email Support</h3>
+          <p>For bug reports, account questions, or general assistance, send us an email with your device model and app version.</p>
+          <a class="btn" href="mailto:support@yourdomain.com?subject=Script%20Reader%20Studio%20Support">Email Support</a>
+        </div>
+        <div class="card contact-card">
+          <h3>Feature Requests</h3>
+          <p>Have an idea that would make reading or rehearsing scripts easier? We read every suggestion.</p>
+          <a class="btn" href="mailto:support@yourdomain.com?subject=Script%20Reader%20Studio%20Feature%20Request">Send Feedback</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <details>
+          <summary>How do I report a bug or crash?</summary>
+          <p>Email support with a brief description of what happened, the steps to reproduce it, and your device/OS version. Screenshots or screen recordings are always helpful.</p>
+        </details>
+        <details>
+          <summary>What should I check if a script won’t import or format properly?</summary>
+          <p>Make sure the file is saved locally on your device and uses a supported text or document format. If the issue persists, try closing and reopening the app or re-importing the file.</p>
+        </details>
+        <details>
+          <summary>How do I request a refund or manage a subscription?</summary>
+          <p>Not applicable since the app is free with no subscriptions needed. </p>
+        </details>
+      </div>
+    </section>
+
+    <section id="privacy">
+      <h2>Privacy Policy</h2>
+      <div class="card policy-text">
+        <p><strong>Data Collection:</strong> Script Reader Studio is designed to respect your privacy. We do not sell, rent, or trade your personal information or script content to third parties.</p>
+        <p><strong>Support Emails:</strong> When you contact support by email, your email address and message are used solely to respond to your inquiry and resolve your issue.</p>
+        <p><strong>Updates:</strong> Any updates to this privacy notice will be posted directly on this page. Last updated: December 2026.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Script Reader Studio. All rights reserved.
+  </footer>
+</body>
+</html>
